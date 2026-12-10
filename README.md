@@ -5,7 +5,7 @@
 <br>
 
 <div align="center">
-  <img width="200" src="https://github.com/user-attachments/assets/ce942107-693f-4c7a-a6e4-2b31b69bc079">
+  <img width="200" alt="UUJJ logo" src="./.github/assets/logo.png">
   
   ### <strong>🐂 최고의 인강 서비스를 경험해보세요! 🐂</strong>
   <br>
@@ -35,31 +35,31 @@
 ## 🐇 Pages
 
 ### 🍎 메인페이지
-  <img width="800" alt="search image" src="https://github.com/user-attachments/assets/c457db27-6124-4087-8ae2-4a4c4cba2c96">
+  <img width="800" alt="메인페이지" src="./.github/assets/page-main.png">
 
 ### 🍎 영상 업로드 페이지
-  <img width="800" alt="search image" src="https://github.com/user-attachments/assets/926e6fbe-2bfb-4d93-be6d-e5e2eef7fc45">
+  <img width="800" alt="영상 업로드 페이지" src="./.github/assets/page-upload.png">
 
 ### 🍎 자막 수정 페이지
-  <img width="800" alt="search image" src="https://github.com/user-attachments/assets/7c5bf318-0bcf-439f-8bed-4472ce35b7ea">
+  <img width="800" alt="자막 수정 페이지" src="./.github/assets/page-subtitle.png">
 
 ### 🍎 강의 정보 입력 페이지
-  <img width="800" alt="search image" src="https://github.com/user-attachments/assets/28bb226a-be11-4e8e-875a-640d9b177c1a">
+  <img width="800" alt="강의 정보 입력 페이지" src="./.github/assets/page-lecture-info.png">
 
 ### 🍎 강의 목록 페이지
-  <img width="800" alt="search image" src="https://github.com/user-attachments/assets/b5b1a239-3aeb-4398-8c48-6998acd095f7">
+  <img width="800" alt="강의 목록 페이지" src="./.github/assets/page-lecture-list.png">
 
 ### 🍎 영상 재생 페이지
-  <img width="800" alt="search image" src="https://github.com/user-attachments/assets/692de74c-6492-4074-96a4-bd3a47b5a129">
+  <img width="800" alt="영상 재생 페이지" src="./.github/assets/page-video-player.gif">
 
 ### 🍎 관리 페이지
-  <img width="800" alt="search image" src="https://github.com/user-attachments/assets/cb4163c9-ef48-4df6-95b1-e16ef86d6f53">
+  <img width="800" alt="관리 페이지" src="./.github/assets/page-admin.gif">
 
 <br><br>
 
-## 💻 System Architechture
+## 💻 System Architecture
 
-<img width="800" alt="system architecture" src="https://github.com/user-attachments/assets/5b8b014e-e6b0-4fd4-8c30-0b028d6fca52">
+<img width="800" alt="system architecture" src="./.github/assets/system-architecture.png">
 
 <br><br>
 
@@ -79,7 +79,7 @@
 <br><br>
 
 ## 💾 ERD
-<img width="800" alt="AInterview ERD" src="https://github.com/user-attachments/assets/834dcbbe-287b-4f6c-81d7-188ca73e0b20">
+<img width="800" alt="ERD" src="./.github/assets/erd.png">
 
 <br><br>
 
@@ -87,8 +87,8 @@
 
 <div markdown="1">
 
-<img width="800" alt="form gptanswer API" src="https://github.com/user-attachments/assets/2429ac6a-04f9-4856-a586-b0b9bad67404">
-<img width="800" alt="form gptanswer API" src="https://github.com/user-attachments/assets/49cf5061-371a-493a-ae5a-7384c8d4485c">
+<img width="800" alt="API 명세 1" src="./.github/assets/api-1.png">
+<img width="800" alt="API 명세 2" src="./.github/assets/api-2.png">
   
 </div>
 
@@ -98,7 +98,6 @@
 
 | Name  | <center>조재현</center> | <center>유호선</center> | <center>조형준</center> | <center>유세정</center> |
 | :-----: | :---------------------------------------: | :---------------------------------------: | :---------------------------------------: | :---------------------------------------: |
-| Profile | <center><img width="150px" height="150px" src="https://github.com/user-attachments/assets/4d9555ec-e7b8-4377-9fbd-9c691f806770" /> </center> | <center><img width="150px" height="150px" src="https://github.com/user-attachments/assets/de78b3dd-23d8-4ce8-91a8-0d5108f40cca" /></center> | <center><img width="150px" height="150px" src="https://github.com/user-attachments/assets/5f1efd63-f77d-4625-b295-539b10ab2efd"/></center> | <center><img width="150px" height="150px" src="https://github.com/user-attachments/assets/59cc5ad7-54de-45de-8758-aa7f3e61ce81" /></center> |
+| Profile | <center><img width="150px" height="150px" alt="조재현" src="./.github/assets/member-jaehyun.png" /></center> | <center><img width="150px" height="150px" alt="유호선" src="./.github/assets/member-hoseon.png" /></center> | <center><img width="150px" height="150px" alt="조형준" src="./.github/assets/member-hyungjun.jpg" /></center> | <center><img width="150px" height="150px" alt="유세정" src="./.github/assets/member-sejeong.png" /></center> |
 | Role    | <center>Team Leader<br>Frontend<br></center> | <center>Frontend</center> | <center>Backend<br>DevOps</center> | <center>Backend<br>DevOps</center> |
 | GitHub  | <center>[@jaehyun-0103](https://github.com/jaehyun-0103)</center> | <center>[@hsyou1129](https://github.com/hsyou1129)</center> | <center>[@Tojaman](https://github.com/Tojaman)</center> | <center>[@Yoosejeong](https://github.com/Yoosejeong)</center> |
-
